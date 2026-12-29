@@ -1,0 +1,317 @@
+[
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "=",
+    "does": "Zoomed in to make text or content larger.",
+    "reverse": "Press ⌘ - to zoom out, or ⌘ 0 to reset to normal size."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "-",
+    "does": "Zoomed out to make text or content smaller.",
+    "reverse": "Press ⌘ = to zoom back in, or ⌘ 0 to reset to normal size."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "0",
+    "does": "Reset the zoom level back to normal size.",
+    "reverse": "Press ⌘ = to zoom in or ⌘ - to zoom out again."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "h",
+    "does": "Hid all windows of the current app.",
+    "reverse": "Click the app's icon in the Dock or press ⌘ Tab to bring it back."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["option", "command"],
+    "key": "h",
+    "does": "Hid every other open app except the one you were using.",
+    "reverse": "Press ⌘ Tab or click any hidden app's icon in the Dock to show it again."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "m",
+    "does": "Minimized the front window into the Dock.",
+    "reverse": "Click the minimized window on the right side of the Dock to restore it."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["option", "command"],
+    "key": "m",
+    "does": "Minimized all open windows of the current app into the Dock.",
+    "reverse": "Click the app's minimized windows in the Dock to restore them."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["control", "command"],
+    "key": "f",
+    "does": "Toggled full-screen mode, hiding the menu bar and Dock.",
+    "reverse": "Press ⌃ ⌘ F again (or move the pointer to the top and click the green button) to exit full screen."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["control", "option", "command"],
+    "key": "8",
+    "does": "Inverted the screen colours (Accessibility Invert Colours).",
+    "reverse": "Press ⌃ ⌥ ⌘ 8 again to restore normal colours."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["option", "command"],
+    "key": "8",
+    "does": "Turned Accessibility screen zoom on or off.",
+    "reverse": "Press ⌥ ⌘ 8 again to turn screen zoom off."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["option", "command"],
+    "key": "=",
+    "does": "Zoomed the whole screen in (Accessibility Zoom).",
+    "reverse": "Press ⌥ ⌘ - to zoom out, or ⌥ ⌘ 8 to turn screen zoom off."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["option", "command"],
+    "key": "-",
+    "does": "Zoomed the whole screen out (Accessibility Zoom).",
+    "reverse": "Press ⌥ ⌘ = to zoom in, or ⌥ ⌘ 8 to turn screen zoom off."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["command"],
+    "key": "f5",
+    "does": "Turned VoiceOver screen reader on or off.",
+    "reverse": "Press ⌘ F5 again to turn VoiceOver off."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["option", "command"],
+    "key": "d",
+    "does": "Turned Dock auto-hiding on or off, making the Dock disappear or reappear.",
+    "reverse": "Press ⌥ ⌘ D again to restore the Dock."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["control", "command"],
+    "key": "q",
+    "does": "Locked the screen immediately.",
+    "reverse": "Enter your password or use Touch ID to unlock."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "w",
+    "does": "Closed the front window or tab.",
+    "reverse": "In browsers, press ⇧ ⌘ T to reopen the closed tab; in other apps, reopen the file from File > Open Recent."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["option", "command"],
+    "key": "w",
+    "does": "Closed all open windows in the current app.",
+    "reverse": "Reopen your documents from the app's File > Open Recent menu."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "q",
+    "does": "Quit the current app completely.",
+    "reverse": "Reopen the app from the Dock, Spotlight (⌘ Space), or Applications."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "z",
+    "does": "Undid the last action.",
+    "reverse": "Press ⇧ ⌘ Z to redo it."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["shift", "command"],
+    "key": "z",
+    "does": "Redid the action you previously undid.",
+    "reverse": "Press ⌘ Z to undo it again."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "a",
+    "does": "Selected everything in the current document or field.",
+    "reverse": "Click once anywhere inside the document or press an arrow key to clear the selection."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "x",
+    "does": "Cut the selected text or item and copied it to the clipboard.",
+    "reverse": "Press ⌘ Z to put it back where it was."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "f",
+    "does": "Opened the Find bar to search inside the current window.",
+    "reverse": "Press Esc to close the Find bar."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": "p",
+    "does": "Opened the Print dialog.",
+    "reverse": "Press Esc or click Cancel to close the Print dialog."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["command"],
+    "key": ",",
+    "does": "Opened the current app's Settings window.",
+    "reverse": "Press ⌘ W to close the Settings window."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["option", "command"],
+    "key": "t",
+    "does": "Hid or showed the window's top toolbar.",
+    "reverse": "Press ⌥ ⌘ T again to bring the toolbar back."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["option", "command"],
+    "key": "s",
+    "does": "Hid or showed the window's sidebar.",
+    "reverse": "Press ⌥ ⌘ S again to toggle the sidebar back."
+  },
+  {
+    "app": "Finder",
+    "modifiers": ["option", "command"],
+    "key": "s",
+    "does": "Hid or showed the Finder sidebar.",
+    "reverse": "Press ⌥ ⌘ S again to bring the Finder sidebar back."
+  },
+  {
+    "app": "Finder",
+    "modifiers": ["option", "command"],
+    "key": "p",
+    "does": "Showed or hid the folder path bar at the bottom of Finder.",
+    "reverse": "Press ⌥ ⌘ P again to toggle the path bar."
+  },
+  {
+    "app": "Finder",
+    "modifiers": ["command"],
+    "key": "/",
+    "does": "Showed or hid the status bar at the bottom of Finder.",
+    "reverse": "Press ⌘ / again to toggle the status bar."
+  },
+  {
+    "app": "Finder",
+    "modifiers": ["shift", "command"],
+    "key": "p",
+    "does": "Showed or hid the preview pane on the right side of Finder.",
+    "reverse": "Press ⇧ ⌘ P again to toggle the preview pane."
+  },
+  {
+    "app": "Finder",
+    "modifiers": ["shift", "command"],
+    "key": ".",
+    "does": "Showed or hid hidden system files (dotfiles) in Finder.",
+    "reverse": "Press ⇧ ⌘ . again to hide them."
+  },
+  {
+    "app": "Finder",
+    "modifiers": ["command"],
+    "key": "backspace",
+    "does": "Moved the selected file or folder to the Trash.",
+    "reverse": "Press ⌘ Z immediately to put it back, or open Trash and choose Put Back."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["shift", "command"],
+    "key": "t",
+    "does": "Reopened the most recently closed tab.",
+    "reverse": "Press ⌘ W to close the tab again."
+  },
+  {
+    "app": "Any app",
+    "modifiers": ["shift", "command"],
+    "key": "b",
+    "does": "Showed or hid the bookmarks bar (in browsers) or toggled a sidebar.",
+    "reverse": "Press ⇧ ⌘ B again to toggle it back."
+  },
+  {
+    "app": "Safari",
+    "modifiers": ["option", "command"],
+    "key": "i",
+    "does": "Opened or closed Safari's Web Inspector developer panel.",
+    "reverse": "Press ⌥ ⌘ I again to close Web Inspector."
+  },
+  {
+    "app": "Google Chrome",
+    "modifiers": ["option", "command"],
+    "key": "i",
+    "does": "Opened or closed Chrome DevTools developer panel.",
+    "reverse": "Press ⌥ ⌘ I again to close DevTools."
+  },
+  {
+    "app": "Safari",
+    "modifiers": ["shift", "command"],
+    "key": "r",
+    "does": "Turned Safari Reader view on or off, changing the page layout.",
+    "reverse": "Press ⇧ ⌘ R again to return to the normal web page."
+  },
+  {
+    "app": "Google Chrome",
+    "modifiers": ["option", "command"],
+    "key": "u",
+    "does": "Opened a new tab showing the raw HTML source of the page.",
+    "reverse": "Press ⌘ W to close the page source tab."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["control", "command"],
+    "key": "space",
+    "does": "Opened the Emoji & Symbols picker popup.",
+    "reverse": "Press Esc to close the Emoji & Symbols picker."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["command"],
+    "key": "space",
+    "does": "Opened Spotlight search in the middle of the screen.",
+    "reverse": "Press Esc or ⌘ Space again to close Spotlight."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["command"],
+    "key": "tab",
+    "does": "Switched to another open app.",
+    "reverse": "Press ⌘ Tab again to switch back to the previous app."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["command"],
+    "key": "`",
+    "does": "Switched to another window of the same app.",
+    "reverse": "Press ⌘ ` (or ⇧ ⌘ `) to cycle back to the previous window."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["shift", "command"],
+    "key": "5",
+    "does": "Opened the screenshot and screen recording overlay bar.",
+    "reverse": "Press Esc to dismiss the screenshot bar."
+  },
+  {
+    "app": "macOS",
+    "modifiers": ["option", "command"],
+    "key": "escape",
+    "does": "Opened the Force Quit Applications window.",
+    "reverse": "Press Esc or click the red close button to dismiss it without quitting anything."
+  }
+]
